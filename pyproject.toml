@@ -1,0 +1,23 @@
+[project]
+name = "causal-scope"
+version = "0.1.0"
+description = "Causal Inference and Discovery for Data Analysis"
+readme = "README.md"
+authors = [
+    { name = "aryelsoares", email = "aryelsoares.dev@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dowhy>=0.14",
+    "econml>=0.17.1",
+    "plotly>=7.2.0",
+    "streamlit>=1.68.0",
+    "tigramite>=5.2.10.1",
+]
+
+[project.scripts]
+causal-scope = "causal_scope:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
